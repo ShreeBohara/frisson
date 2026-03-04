@@ -1,0 +1,31 @@
+:root {
+  --font-display: "Syne", "Avenir Next", sans-serif;
+  --font-body: "Manrope", "SF Pro Text", sans-serif;
+
+  --text-primary: #edf3ff;
+  --text-strong: #f8fbff;
+  --text-secondary: #c6d2e9;
+  --text-soft: #a4b2cf;
+  --text-muted: #7f8da9;
+
+  --dock-bg: color-mix(in srgb, #091121 88%, transparent);
+  --dock-border: color-mix(in srgb, #9ab0da 38%, transparent);
+  --dock-shadow: 0 28px 62px rgba(2, 7, 18, 0.6);
+  --dock-blur: 24px;
+
+  --chip-bg: color-mix(in srgb, #0f1a2f 82%, transparent);
+  --chip-bg-active: color-mix(in srgb, #1a2a47 92%, transparent);
+  --chip-border: color-mix(in srgb, #a8bce1 32%, transparent);
+
+  --surface-quiet: color-mix(in srgb, #121f35 74%, transparent);
+  --surface-elevated: color-mix(in srgb, #0b162c 82%, transparent);
+  --border-strong: color-mix(in srgb, #dce8ff 48%, transparent);
+  --shadow-elevated: 0 32px 76px rgba(2, 7, 20, 0.64);
+
+  --deck-max-width: 1020px;
+  --deck-gap: 0.72rem;
+
+  --radius-sm: 13px;
+  --radius-md: 22px;
+  --radius-pill: 999px;
+}

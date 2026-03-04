@@ -1,0 +1,12 @@
+node_modules/
+.pnpm-store/
+.DS_Store
+
+apps/web/node_modules/
+apps/web/.next/
+apps/web/playwright-report/
+apps/web/test-results/
+
+.env
+.env.*
+!.env.example
